@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Mentor | RSS Feed Reader Challenge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Heebo:wght@400;500;700&display=swap');
+        body { font-family: 'Barlow', sans-serif; }
+        .font-secondary { font-family: 'Heebo', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#f2f5f9] text-[#1e293b] min-h-screen antialiased">
+
+    <header class="bg-white border-b border-gray-200 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 flex items-center justify-center">
+                    <svg viewBox="0 0 31 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full text-slate-800"><path d="M15.5 0L30.2224 25.5H0.777568L15.5 0Z" fill="currentColor"/></svg>
+                </div>
+                <span class="font-bold text-xl tracking-tight uppercase">Frontend Mentor</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-[11px] font-bold uppercase tracking-widest text-slate-600">
+                <a href="#" class="hover:text-indigo-600">Explore <i class="fa-solid fa-chevron-down ml-1"></i></a>
+                <a href="#" class="hover:text-indigo-600">For Companies <i class="fa-solid fa-chevron-down ml-1"></i></a>
+                <a href="#" class="flex items-center gap-1">Unlock <span class="bg-indigo-600 text-white px-1.5 py-0.5 rounded text-[9px]">Pro</span></a>
+                <i class="fa-regular fa-bell text-lg cursor-pointer"></i>
+                <div class="w-8 h-8 rounded-full bg-slate-200 border border-slate-300"></div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        
+        <div class="mb-8 border-y border-gray-200 py-3 flex">
+            <span class="border-x border-gray-200 px-6 text-[11px] font-bold uppercase tracking-[3px] text-slate-500">Challenge</span>
+        </div>
+
+        <div class="flex border-b border-gray-300 mb-10 overflow-x-auto">
+            <div class="min-w-[150px] flex-1 pb-4 border-b-2 border-indigo-600">
+                <p class="text-[10px] font-bold uppercase tracking-[2px] text-indigo-400">Step 1</p>
+                <h3 class="text-indigo-900 font-bold text-lg whitespace-nowrap">Start challenge</h3>
+            </div>
+            <div class="min-w-[150px] flex-1 pb-4 border-b-2 border-transparent opacity-50">
+                <p class="text-[10px] font-bold uppercase tracking-[2px] text-gray-400">Step 2</p>
+                <h3 class="text-gray-500 font-bold text-lg whitespace-nowrap">Submit solution</h3>
+            </div>
+            <div class="min-w-[150px] flex-1 pb-4 border-b-2 border-transparent opacity-50">
+                <p class="text-[10px] font-bold uppercase tracking-[2px] text-gray-400">Step 3</p>
+                <h3 class="text-gray-500 font-bold text-lg whitespace-nowrap">Improve solution</h3>
+            </div>
+            <div class="min-w-[150px] flex-1 pb-4 border-b-2 border-transparent opacity-50">
+                <p class="text-[10px] font-bold uppercase tracking-[2px] text-gray-400">Step 4</p>
+                <h3 class="text-gray-500 font-bold text-lg whitespace-nowrap">Review solutions</h3>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-[2rem] p-8 md:p-12 flex flex-col md:flex-row gap-12 items-center shadow-sm relative overflow-hidden border border-white">
+            
+            <div class="flex-1 space-y-6 z-10">
+                <div class="flex items-center gap-3">
+                    <span class="bg-[#e0e7ff] text-[#4f46e5] text-[10px] font-bold px-2 py-1 rounded-full uppercase">Free</span>
+                    <div class="flex gap-1.5">
+                        <span class="bg-sky-100 text-sky-600 text-[11px] font-bold px-2 py-0.5 rounded">HTML</span>
+                        <span class="bg-amber-100 text-amber-600 text-[11px] font-bold px-2 py-0.5 rounded">CSS</span>
+                        <span class="bg-red-100 text-red-600 text-[11px] font-bold px-2 py-0.5 rounded">JS</span>
+                    </div>
+                    <span class="ml-auto flex items-center gap-2 text-[10px] font-bold uppercase text-orange-500 tracking-wider">
+                        <span class="w-3 h-3 bg-orange-500 rounded-sm"></span> Advanced
+                    </span>
+                </div>
+
+                <h1 class="text-3xl md:text-5xl font-bold text-slate-800 leading-tight font-secondary">RSS feed reader</h1>
+                
+                <p class="text-gray-500 leading-relaxed text-lg max-w-lg">
+                    Build an RSS feed reader that lets users subscribe to blogs and news sources, 
+                    organize feeds into categories, and browse articles in a unified timeline.
+                </p>
+
+                <button class="bg-[#ed2c49] hover:bg-[#d41f3a] text-white font-bold italic uppercase tracking-[3px] px-12 py-5 rounded-full shadow-lg shadow-red-200 transition-all active:scale-95 text-sm">
+                    Start Challenge
+                </button>
+
+                <div class="flex items-center gap-4 pt-6">
+                    <div class="w-12 h-12 rounded-full bg-indigo-50 flex items-center justify-center border border-indigo-100">
+                        <i class="fa-solid fa-users text-indigo-500"></i>
+                    </div>
+                    <p class="text-sm text-gray-600">Join <span class="font-bold text-slate-800">325</span> people who have taken this challenge</p>
+                </div>
+            </div>
+
+            <div class="flex-1 relative w-full">
+                <div class="bg-slate-100 p-6 rounded-3xl rotate-3 scale-95 md:scale-100">
+                    <img src="https://res.cloudinary.com/dz209s6jk/image/upload/v1714434130/Challenges/vrttetjyvrcbjijw9huo.jpg" 
+                         alt="Project Preview" 
+                         class="rounded-xl shadow-2xl -rotate-3 transition hover:rotate-0 duration-500">
+                </div>
+                <div class="absolute -bottom-4 left-1/2 -translate-x-1/2">
+                    <button class="bg-[#3e54a3] text-white text-[10px] font-bold uppercase tracking-[2px] px-8 py-2.5 rounded-full shadow-xl">
+                        Design Concept
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 bg-[#e6fcf5] border border-[#c2f3e3] rounded-2xl p-6 flex items-start md:items-center gap-5">
+            <div class="w-14 h-14 bg-[#c2f3e3] rounded-full flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-cube text-[#0891b2] text-2xl"></i>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-800 text-lg">This is a product challenge</h4>
+                <p class="text-gray-600">No designs are provided. Build from a specification, collaborate with AI for design decisions, and ship a real deployed product.</p>
+            </div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            
+            <div class="lg:col-span-2 bg-white rounded-[2rem] p-8 md:p-10 shadow-sm border border-gray-100">
+                <div class="flex items-center gap-4 mb-8">
+                    <span class="text-3xl">📝</span>
+                    <h2 class="text-2xl font-bold text-slate-800 font-secondary">Brief</h2>
+                </div>
+                
+                <div class="space-y-6 text-gray-600 leading-relaxed text-[17px]">
+                    <p>Your challenge is to build <span class="font-bold">Frontpage</span>, a content aggregator that pulls RSS and Atom feeds into a single, well-designed reading dashboard. <strong class="text-slate-900 bg-yellow-100 px-1">There's no Figma file for this challenge</strong> — you'll make all the design decisions yourself.</p>
+                    
+                    <p>We provide a brand kit with design tokens, sample data with curated RSS feeds, and detailed specs in the starter code. You can use any tools you like to help you complete the challenge.</p>
+
+                    <h3 class="font-bold text-slate-900 text-xl pt-4">Your users should be able to:</h3>
+                    <ul class="space-y-3 list-inside">
+                        <li class="flex items-start gap-2"><span class="text-indigo-500 font-bold">•</span> Add, organize, and manage RSS/Atom feed subscriptions</li>
+                        <li class="flex items-start gap-2"><span class="text-indigo-500 font-bold">•</span> Browse, search, and bookmark articles</li>
+                        <li class="flex items-start gap-2"><span class="text-indigo-500 font-bold">•</span> Read articles in an in-app reader view</li>
+                        <li class="flex items-start gap-2"><span class="text-indigo-500 font-bold">•</span> Import and export subscriptions using OPML</li>
+                        <li class="flex items-start gap-2"><span class="text-indigo-500 font-bold">•</span> View the optimal layout depending on device</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <div class="bg-white rounded-[2rem] p-8 shadow-sm border border-gray-100">
+                    <div class="flex items-center gap-4 mb-6">
+                        <span class="text-2xl">🗃</span>
+                        <h2 class="text-xl font-bold text-slate-800">Assets provided</h2>
+                    </div>
+                    <ul class="space-y-4 text-sm font-medium">
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <i class="fa-solid fa-check text-emerald-500 w-5"></i> Detailed specification
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <i class="fa-solid fa-check text-emerald-500 w-5"></i> Brand kit & guidance
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <i class="fa-solid fa-check text-emerald-500 w-5"></i> Tailwind config
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-400">
+                            <i class="fa-solid fa-xmark text-rose-500 w-5"></i> <span class="line-through decoration-slate-300">Figma design file</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-[2rem] p-8 shadow-sm border border-gray-100">
+                    <div class="flex items-center gap-4 mb-6">
+                        <span class="text-2xl">💡</span>
+                        <h2 class="text-xl font-bold text-slate-800 font-secondary">Ideas to test</h2>
+                    </div>
+                    <ol class="space-y-4 text-sm text-slate-600">
+                        <li class="flex gap-3">
+                            <span class="font-bold text-indigo-500">1.</span> Add keyboard shortcuts
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="font-bold text-indigo-500">2.</span> AI article summarization
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="font-bold text-indigo-500">3.</span> Offline PWA support
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-20 max-w-3xl mx-auto pb-20">
+            <h2 class="text-center text-[10px] font-bold uppercase tracking-[4px] text-slate-400 mb-10">Challenge FAQs</h2>
+            <div class="space-y-4">
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What is a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+                <button class="w-full bg-white border border-gray-200 rounded-2xl p-6 flex justify-between items-center group hover:border-indigo-400 transition-all">
+                    <span class="font-bold text-slate-800 text-left">What assets are provided with a product challenge?</span>
+                    <i class="fa-solid fa-plus text-slate-300 group-hover:text-indigo-500 transition"></i>
+                </button>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
